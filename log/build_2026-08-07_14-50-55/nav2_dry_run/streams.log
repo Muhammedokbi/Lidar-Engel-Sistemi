@@ -1,0 +1,34 @@
+[0.639s] Invoking command in '/home/lagaca/MERVE/build/nav2_dry_run': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lagaca/MERVE/build/nav2_dry_run/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lagaca/MERVE/install/nav2_dry_run/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lagaca/MERVE/build/nav2_dry_run/build --no-deps symlink_data
+[0.880s] running develop
+[1.023s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)
+[1.023s]   self.local_index = Environment(self.shadow_path + sys.path)
+[1.052s] running egg_info
+[1.052s] creating nav2_dry_run.egg-info
+[1.070s] writing nav2_dry_run.egg-info/PKG-INFO
+[1.070s] writing dependency_links to nav2_dry_run.egg-info/dependency_links.txt
+[1.070s] writing entry points to nav2_dry_run.egg-info/entry_points.txt
+[1.070s] writing requirements to nav2_dry_run.egg-info/requires.txt
+[1.070s] writing top-level names to nav2_dry_run.egg-info/top_level.txt
+[1.070s] writing manifest file 'nav2_dry_run.egg-info/SOURCES.txt'
+[1.104s] reading manifest file 'nav2_dry_run.egg-info/SOURCES.txt'
+[1.105s] writing manifest file 'nav2_dry_run.egg-info/SOURCES.txt'
+[1.158s] running build_ext
+[1.158s] Creating /home/lagaca/MERVE/install/nav2_dry_run/lib/python3.12/site-packages/nav2-dry-run.egg-link (link to .)
+[1.158s] Installing command_reporter script to /home/lagaca/MERVE/install/nav2_dry_run/lib/nav2_dry_run
+[1.158s] Installing lio_odom_bridge script to /home/lagaca/MERVE/install/nav2_dry_run/lib/nav2_dry_run
+[1.158s] 
+[1.158s] Installed /home/lagaca/MERVE/build/nav2_dry_run
+[1.158s] running symlink_data
+[1.159s] creating /home/lagaca/MERVE/install/nav2_dry_run/share/ament_index
+[1.159s] creating /home/lagaca/MERVE/install/nav2_dry_run/share/ament_index/resource_index
+[1.159s] creating /home/lagaca/MERVE/install/nav2_dry_run/share/ament_index/resource_index/packages
+[1.159s] symbolically linking /home/lagaca/MERVE/build/nav2_dry_run/resource/nav2_dry_run -> /home/lagaca/MERVE/install/nav2_dry_run/share/ament_index/resource_index/packages
+[1.159s] symbolically linking /home/lagaca/MERVE/build/nav2_dry_run/package.xml -> /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run
+[1.159s] creating /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run/launch
+[1.159s] symbolically linking /home/lagaca/MERVE/build/nav2_dry_run/launch/nav2_dry_run.launch.py -> /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run/launch
+[1.159s] creating /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run/config
+[1.159s] symbolically linking /home/lagaca/MERVE/build/nav2_dry_run/config/nav2_params_backup.yaml -> /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run/config
+[1.159s] symbolically linking /home/lagaca/MERVE/build/nav2_dry_run/config/nav2_params_last.yaml -> /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run/config
+[1.159s] symbolically linking /home/lagaca/MERVE/build/nav2_dry_run/config/nav2_params_onceki.yaml -> /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run/config
+[1.159s] symbolically linking /home/lagaca/MERVE/build/nav2_dry_run/config/nav2_params.yaml -> /home/lagaca/MERVE/install/nav2_dry_run/share/nav2_dry_run/config
+[1.182s] Invoked command in '/home/lagaca/MERVE/build/nav2_dry_run' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lagaca/MERVE/build/nav2_dry_run/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lagaca/MERVE/install/nav2_dry_run/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lagaca/MERVE/build/nav2_dry_run/build --no-deps symlink_data
