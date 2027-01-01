@@ -24,7 +24,7 @@ setup(
         'Nav2 dry-run launcher and human-readable command reporter. '
         'No command is published to /cmd_vel.'
     ),
-    license='Apache-2.0',
+    license='Muhammed Okbi License 1.0',
     entry_points={
         'console_scripts': [
             'command_reporter = nav2_dry_run.command_reporter:main',

@@ -4,4 +4,4 @@ Version: 0.1.0
 Summary: Nav2 dry-run launcher and human-readable command reporter. No command is published to /cmd_vel.
 Maintainer: yapaygaca
 Maintainer-email: user@example.com
-License: Apache-2.0
+License: Muhammed Okbi License 1.0
